@@ -1,0 +1,5 @@
+---
+bool success
+string gesture
+float32 score
+builtin_interfaces/Time stamp

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>person_msgs</name>
+  <name>gesture_interface</name>
   <version>0.0.0</version>
   <description>msgs_for_person</description>
   <maintainer email="keiji.sleep@gmail.com">keiji</maintainer>

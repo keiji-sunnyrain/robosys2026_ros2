@@ -2,7 +2,7 @@ from setuptools import find_packages, setup
 import os                  #追加。OSの機能のパッケージ
 from glob import glob      #追加。グロブ（ワイルドカード）を扱う関数
 
-package_name = 'mypkg'
+package_name = 'hand_gesture_pkg'
 
 setup(
     name=package_name,
@@ -18,7 +18,7 @@ setup(
     zip_safe=True,
     maintainer='keiji',
     maintainer_email='keiji.sleep@gmail.com',
-    description='a package for practice',
+    description='a package to see hand gestures',
     license='BSD-3-Clause',
     extras_require={
         'test': [
@@ -27,8 +27,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'talker = mypkg.talker:main',      #talker.pyのmain関数をtalkerという名前で
-            'listener = mypkg.listener:main',
+            'hand_gesture_node = hand_gesture_pkg.hand_gesture_node:main',
         ],
     },
 )
