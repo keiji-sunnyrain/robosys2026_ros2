@@ -3,7 +3,7 @@
 <package format="3">
   <name>gesture_interface</name>
   <version>0.0.0</version>
-  <description>msgs_for_person</description>
+  <description>msgs_for_gesture</description>
   <maintainer email="keiji.sleep@gmail.com">keiji</maintainer>
   <license>TODO: License declaration</license>
 

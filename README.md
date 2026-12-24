@@ -1,14 +1,18 @@
 # robosys2026
 ロボットシステム学2026の課題2提出用のリポジトリ
 
-# bigprintコマンド
+# hand_gesture_pkg
 ![test](https://github.com/keiji-sunnyrain/robosys2026/actions/workflows/test.yml/badge.svg)
+カメラから取得した指定の手のジェスチャーを見分けてくれるサービスです。<br>
+(すみません、ぜんぜん間に合いませんでした)<br>
 
-標準入出力での入力やコマンドの後に続く文字列をアスキーアートのように特定の記号の並びで表現した物として出力できます。
+# 使い方(Ubuntuなど):
+`$ `<br>
+`$ `<br>
 
-# 使い方:
-`$ ./bigprint text`<br>
-`$ ./bigprint -c '使いたい記号' text`<br>
+# 使い方(WSL):
+WSLで試す場合は直接カメラの情報を得ることは難しいため、
+
 
 # 実行例:
 単一のコマンドのみで実行<br>
